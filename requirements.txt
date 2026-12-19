@@ -1,5 +1,5 @@
 streamlit
-google-genai
-pytesseract
-Pillow
+groq
 python-docx
+pillow
+pytesseract
